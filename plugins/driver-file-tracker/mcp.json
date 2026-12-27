@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "drivers": {
+      "type": "streamable-http",
+      "url": "https://driverfiles.sparrowplugins.com/mcp"
+    }
+  }
+}
