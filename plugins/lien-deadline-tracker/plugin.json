@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sparrow-lien-deadline-tracker",
+  "version": "1.0.0",
+  "description": "Works out notice, lien and lawsuit dates for private jobs in California, Texas, Florida, Arizona and Washington, with a link to the statute for each one. For other states it tracks the dates you add yourself.",
+  "author": {
+    "name": "Sparrow Plugins",
+    "email": "support@sparrowplugins.com",
+    "url": "https://sparrowplugins.com"
+  },
+  "homepage": "https://liendeadlines.sparrowplugins.com",
+  "license": "MIT",
+  "repository": "https://github.com/sparrowplugins/ai-connectors"
+}
