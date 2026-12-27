@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sparrow-sso-expiry-tracker",
+  "version": "1.0.0",
+  "description": "Tracks the expiry dates of SAML signing certificates and app client secrets, who owns each one, and what needs renewing next. It can read the dates from a public SAML metadata address.",
+  "author": {
+    "name": "Sparrow Plugins",
+    "email": "support@sparrowplugins.com",
+    "url": "https://sparrowplugins.com"
+  },
+  "homepage": "https://ssoexpiry.sparrowplugins.com",
+  "license": "MIT",
+  "repository": "https://github.com/sparrowplugins/ai-connectors"
+}
