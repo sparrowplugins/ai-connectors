@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "inspections": {
+      "type": "streamable-http",
+      "url": "https://inspectiondates.sparrowplugins.com/mcp"
+    }
+  }
+}

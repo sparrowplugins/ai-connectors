@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sparrow-building-inspections",
+  "version": "1.0.0",
+  "description": "Keeps the inspection schedule for each building, such as fire extinguishers, sprinklers, alarms, elevators and backflow tests, and the problems inspectors found that are still open.",
+  "author": {
+    "name": "Sparrow Plugins",
+    "email": "support@sparrowplugins.com",
+    "url": "https://sparrowplugins.com"
+  },
+  "homepage": "https://inspectiondates.sparrowplugins.com",
+  "license": "MIT",
+  "repository": "https://github.com/sparrowplugins/ai-connectors"
+}
