@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sparrow-hazardous-waste-dates",
+  "version": "1.0.0",
+  "description": "Counts the 90, 180 or 270 days a hazardous waste container can stay on site, the three days for a full satellite container, and how long to wait for the signed manifest after pickup.",
+  "author": {
+    "name": "Sparrow Plugins",
+    "email": "support@sparrowplugins.com",
+    "url": "https://sparrowplugins.com"
+  },
+  "homepage": "https://hazwastedates.sparrowplugins.com",
+  "license": "MIT",
+  "repository": "https://github.com/sparrowplugins/ai-connectors"
+}

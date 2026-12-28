@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "hazwaste": {
+      "type": "streamable-http",
+      "url": "https://hazwastedates.sparrowplugins.com/mcp"
+    }
+  }
+}
