@@ -1,14 +1,19 @@
 # Sparrow AI connectors
 
-You can ask Claude or Cursor which certificate runs out next, or whose license is due. For that it needs somewhere to look the dates up. These fifteen connectors keep the dates for you, and each one works on its own.
+You can ask Claude or Cursor which certificate runs out next, or whose license is due. It can't answer until it has somewhere to look. These twenty connectors keep the dates for you, and each one works on its own, so you only add the ones you need.
 
 | Connector | What it does |
 |---|---|
 | [Sparrow Building Inspections](plugins/building-inspections) | Track building inspections |
 | [Sparrow Calibration Tracker](plugins/calibration-tracker) | Track calibration due dates |
 | [Certified Payroll Check](plugins/certified-payroll-check) | Check Davis-Bacon payroll |
+| [Sparrow COBRA Notice Dates](plugins/cobra-notice-dates) | Track COBRA deadlines |
 | [Sparrow Contract Notice Dates](plugins/contract-notice-dates) | Track contract notice dates |
 | [Sparrow Driver File Tracker](plugins/driver-file-tracker) | Track DOT driver files |
+| [Sparrow FMLA Leave Log](plugins/fmla-leave-log) | Track FMLA leave left |
+| [Sparrow Grant Report Dates](plugins/grant-report-dates) | Track grant report dates |
+| [Sparrow Hazardous Waste Dates](plugins/hazardous-waste-dates) | Track waste drum deadlines |
+| [Sparrow I-9 Dates](plugins/i-9-dates) | Track Form I-9 dates |
 | [Sparrow Lien Deadline Tracker](plugins/lien-deadline-tracker) | Track construction lien dates |
 | [Sparrow Refrigerant Leak Log](plugins/refrigerant-leak-log) | Track refrigerant leaks |
 | [Sparrow Retainage Tracker](plugins/retainage-tracker) | Track retainage owed to you |
