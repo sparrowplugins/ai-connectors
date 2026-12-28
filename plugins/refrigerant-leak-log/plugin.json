@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sparrow-refrigerant-leak-log",
+  "version": "1.0.0",
+  "description": "Keeps a log of refrigerant added to each cooling system, works out the leak rate each time, and shows when repairs, tests and leak inspections are due under the US rule for systems of 15 pounds or more.",
+  "author": {
+    "name": "Sparrow Plugins",
+    "email": "support@sparrowplugins.com",
+    "url": "https://sparrowplugins.com"
+  },
+  "homepage": "https://refrigerantlog.sparrowplugins.com",
+  "license": "MIT",
+  "repository": "https://github.com/sparrowplugins/ai-connectors"
+}
