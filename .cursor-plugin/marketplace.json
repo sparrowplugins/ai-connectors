@@ -39,9 +39,19 @@
       "description": "Works out notice, lien and lawsuit dates for private jobs in California, Texas, Florida, Arizona and Washington, with a link to the statute for each one. For other states it tracks the dates you add yourself."
     },
     {
+      "name": "sparrow-refrigerant-leak-log",
+      "source": "plugins/refrigerant-leak-log",
+      "description": "Keeps a log of refrigerant added to each cooling system, works out the leak rate each time, and shows when repairs, tests and leak inspections are due under the US rule for systems of 15 pounds or more."
+    },
+    {
       "name": "sparrow-retainage-tracker",
       "source": "plugins/retainage-tracker",
       "description": "Adds up the money held back from each progress bill on a construction job, takes off what has been released, and shows what is still owed and when it should be paid."
+    },
+    {
+      "name": "sparrow-safety-training-log",
+      "source": "plugins/safety-training-log",
+      "description": "Keeps the safety courses each worker needs and when they last took them, fills in the repeat interval for six common OSHA topics, and shows who is overdue or was never trained."
     },
     {
       "name": "sparrow-sso-expiry-tracker",
@@ -54,9 +64,24 @@
       "description": "Keeps the renewal date of each staff license and certification, the training hours logged towards it, and what information is still missing."
     },
     {
+      "name": "sparrow-submittal-schedule",
+      "source": "plugins/submittal-schedule",
+      "description": "Counts back from the day a material is needed on site through its lead time and review time, shows the last day to send the submittal and place the order, and tracks what is still in review."
+    },
+    {
+      "name": "sparrow-tool-checkout",
+      "source": "plugins/tool-checkout",
+      "description": "Keeps a list of your tools and small equipment, who took each one, which job it went to and when it should be back, and shows what is overdue, broken or lost."
+    },
+    {
       "name": "sparrow-trucking-filings",
       "source": "plugins/trucking-filings",
       "description": "Works out when a US trucking company's IFTA returns, Form 2290, UCR registration, MCS-150 update and yearly truck inspections are due, and keeps track of which ones are done."
+    },
+    {
+      "name": "sparrow-vendor-insurance",
+      "source": "plugins/vendor-insurance",
+      "description": "Keeps the insurance you ask each vendor or subcontractor for, the policies on their certificate and the expiry dates, and shows what has expired, is missing or falls short."
     }
   ]
 }
