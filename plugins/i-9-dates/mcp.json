@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "i9": {
+      "type": "streamable-http",
+      "url": "https://i9dates.sparrowplugins.com/mcp"
+    }
+  }
+}

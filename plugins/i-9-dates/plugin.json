@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sparrow-i-9-dates",
+  "version": "1.0.0",
+  "description": "Keeps the Form I-9 dates for each employee: when Section 2 has to be finished, when temporary work authorization has to be checked again, and how long to keep the form after someone leaves.",
+  "author": {
+    "name": "Sparrow Plugins",
+    "email": "support@sparrowplugins.com",
+    "url": "https://sparrowplugins.com"
+  },
+  "homepage": "https://i9dates.sparrowplugins.com",
+  "license": "MIT",
+  "repository": "https://github.com/sparrowplugins/ai-connectors"
+}
