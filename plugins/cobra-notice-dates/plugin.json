@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sparrow-cobra-notice-dates",
+  "version": "1.0.0",
+  "description": "Works out the federal COBRA dates after someone loses health coverage: when the notice has to go out, when the election period ends, when the first payment can be required and how long coverage can last.",
+  "author": {
+    "name": "Sparrow Plugins",
+    "email": "support@sparrowplugins.com",
+    "url": "https://sparrowplugins.com"
+  },
+  "homepage": "https://cobranotices.sparrowplugins.com",
+  "license": "MIT",
+  "repository": "https://github.com/sparrowplugins/ai-connectors"
+}
