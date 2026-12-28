@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sparrow-vendor-insurance",
+  "version": "1.0.0",
+  "description": "Keeps the insurance you ask each vendor or subcontractor for, the policies on their certificate and the expiry dates, and shows what has expired, is missing or falls short.",
+  "author": {
+    "name": "Sparrow Plugins",
+    "email": "support@sparrowplugins.com",
+    "url": "https://sparrowplugins.com"
+  },
+  "homepage": "https://vendorinsurance.sparrowplugins.com",
+  "license": "MIT",
+  "repository": "https://github.com/sparrowplugins/ai-connectors"
+}
