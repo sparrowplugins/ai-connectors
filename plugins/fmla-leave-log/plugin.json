@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sparrow-fmla-leave-log",
+  "version": "1.0.0",
+  "description": "Adds up the FMLA leave each employee has taken in weeks and hours, works out what is left under your 12-month method, including the rolling one, and shows when your notices are due.",
+  "author": {
+    "name": "Sparrow Plugins",
+    "email": "support@sparrowplugins.com",
+    "url": "https://sparrowplugins.com"
+  },
+  "homepage": "https://fmlaleave.sparrowplugins.com",
+  "license": "MIT",
+  "repository": "https://github.com/sparrowplugins/ai-connectors"
+}
