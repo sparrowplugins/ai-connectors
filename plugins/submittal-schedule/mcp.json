@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "submittals": {
+      "type": "streamable-http",
+      "url": "https://submittals.sparrowplugins.com/mcp"
+    }
+  }
+}
