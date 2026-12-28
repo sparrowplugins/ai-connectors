@@ -24,6 +24,11 @@
       "description": "Compares each worker's pay and fringe with the wage rates you save for a project, works out overtime, and lists weeks that have no payroll saved."
     },
     {
+      "name": "sparrow-cobra-notice-dates",
+      "source": "plugins/cobra-notice-dates",
+      "description": "Works out the federal COBRA dates after someone loses health coverage: when the notice has to go out, when the election period ends, when the first payment can be required and how long coverage can last."
+    },
+    {
       "name": "sparrow-contract-notice-dates",
       "source": "plugins/contract-notice-dates",
       "description": "Keeps the end date, renewal length and notice period of each contract, works out the last day to give notice, and shows which contracts still need a decision."
@@ -32,6 +37,26 @@
       "name": "sparrow-driver-file-tracker",
       "source": "plugins/driver-file-tracker",
       "description": "Keeps a checklist of the documents in each truck driver qualification file, works out when yearly checks are due again, and shows what is missing."
+    },
+    {
+      "name": "sparrow-fmla-leave-log",
+      "source": "plugins/fmla-leave-log",
+      "description": "Adds up the FMLA leave each employee has taken in weeks and hours, works out what is left under your 12-month method, including the rolling one, and shows when your notices are due."
+    },
+    {
+      "name": "sparrow-grant-report-dates",
+      "source": "plugins/grant-report-dates",
+      "description": "Works out the report dates for each grant from its start, end and reporting schedule, using the federal rule unless the award says otherwise, and compares money spent with time gone."
+    },
+    {
+      "name": "sparrow-hazardous-waste-dates",
+      "source": "plugins/hazardous-waste-dates",
+      "description": "Counts the 90, 180 or 270 days a hazardous waste container can stay on site, the three days for a full satellite container, and how long to wait for the signed manifest after pickup."
+    },
+    {
+      "name": "sparrow-i-9-dates",
+      "source": "plugins/i-9-dates",
+      "description": "Keeps the Form I-9 dates for each employee: when Section 2 has to be finished, when temporary work authorization has to be checked again, and how long to keep the form after someone leaves."
     },
     {
       "name": "sparrow-lien-deadline-tracker",
