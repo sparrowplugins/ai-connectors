@@ -9,6 +9,11 @@
   },
   "plugins": [
     {
+      "name": "sparrow-benefit-plan-dates",
+      "source": "plugins/benefit-plan-dates",
+      "description": "Works out the Form 5500 due date, the extended date, the summary annual report date and the last day to tell people about plan changes, for each 401(k) or benefit plan and each plan year."
+    },
+    {
       "name": "sparrow-building-inspections",
       "source": "plugins/building-inspections",
       "description": "Keeps the inspection schedule for each building, such as fire extinguishers, sprinklers, alarms, elevators and backflow tests, and the problems inspectors found that are still open."
@@ -32,6 +37,11 @@
       "name": "sparrow-contract-notice-dates",
       "source": "plugins/contract-notice-dates",
       "description": "Keeps the end date, renewal length and notice period of each contract, works out the last day to give notice, and shows which contracts still need a decision."
+    },
+    {
+      "name": "sparrow-crane-inspections",
+      "source": "plugins/crane-inspections",
+      "description": "Keeps the monthly and yearly inspection dates for each crane and chain sling, records who inspected it and what they found, and says what a crane needs before it goes back to work after standing idle."
     },
     {
       "name": "sparrow-driver-file-tracker",
@@ -64,6 +74,11 @@
       "description": "Works out notice, lien and lawsuit dates for private jobs in California, Texas, Florida, Arizona and Washington, with a link to the statute for each one. For other states it tracks the dates you add yourself."
     },
     {
+      "name": "sparrow-patent-and-trademark-dates",
+      "source": "plugins/patent-and-trademark-dates",
+      "description": "You enter a grant or registration date, and it works out when each US patent maintenance fee or trademark renewal opens, when it's due and how long you can still pay late. It keeps the dates for everything you own."
+    },
+    {
       "name": "sparrow-refrigerant-leak-log",
       "source": "plugins/refrigerant-leak-log",
       "description": "Keeps a log of refrigerant added to each cooling system, works out the leak rate each time, and shows when repairs, tests and leak inspections are due under the US rule for systems of 15 pounds or more."
@@ -79,6 +94,11 @@
       "description": "Keeps the safety courses each worker needs and when they last took them, fills in the repeat interval for six common OSHA topics, and shows who is overdue or was never trained."
     },
     {
+      "name": "sparrow-security-deposit-dates",
+      "source": "plugins/security-deposit-dates",
+      "description": "Works out the last day to return a tenant's security deposit or send the itemized statement after they move out, and keeps the deductions and the amount to give back for each home."
+    },
+    {
       "name": "sparrow-sso-expiry-tracker",
       "source": "plugins/sso-expiry-tracker",
       "description": "Tracks the expiry dates of SAML signing certificates and app client secrets, who owns each one, and what needs renewing next. It can read the dates from a public SAML metadata address."
@@ -87,6 +107,11 @@
       "name": "sparrow-staff-license-renewals",
       "source": "plugins/staff-license-renewals",
       "description": "Keeps the renewal date of each staff license and certification, the training hours logged towards it, and what information is still missing."
+    },
+    {
+      "name": "sparrow-stormwater-inspections",
+      "source": "plugins/stormwater-inspections",
+      "description": "Keeps the SWPPP inspection schedule for each construction site: the next routine inspection, the extra one after rain, and the last day to fix each problem you found."
     },
     {
       "name": "sparrow-submittal-schedule",
