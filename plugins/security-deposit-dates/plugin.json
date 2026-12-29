@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sparrow-security-deposit-dates",
+  "version": "1.0.0",
+  "description": "Works out the last day to return a tenant's security deposit or send the itemized statement after they move out, and keeps the deductions and the amount to give back for each home.",
+  "author": {
+    "name": "Sparrow Plugins",
+    "email": "support@sparrowplugins.com",
+    "url": "https://sparrowplugins.com"
+  },
+  "homepage": "https://depositdates.sparrowplugins.com",
+  "license": "MIT",
+  "repository": "https://github.com/sparrowplugins/ai-connectors"
+}
