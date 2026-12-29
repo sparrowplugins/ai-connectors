@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sparrow-benefit-plan-dates",
+  "version": "1.0.0",
+  "description": "Works out the Form 5500 due date, the extended date, the summary annual report date and the last day to tell people about plan changes, for each 401(k) or benefit plan and each plan year.",
+  "author": {
+    "name": "Sparrow Plugins",
+    "email": "support@sparrowplugins.com",
+    "url": "https://sparrowplugins.com"
+  },
+  "homepage": "https://benefitplans.sparrowplugins.com",
+  "license": "MIT",
+  "repository": "https://github.com/sparrowplugins/ai-connectors"
+}
