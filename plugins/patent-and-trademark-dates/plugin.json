@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sparrow-patent-and-trademark-dates",
+  "version": "1.0.0",
+  "description": "You enter a grant or registration date, and it works out when each US patent maintenance fee or trademark renewal opens, when it's due and how long you can still pay late. It keeps the dates for everything you own.",
+  "author": {
+    "name": "Sparrow Plugins",
+    "email": "support@sparrowplugins.com",
+    "url": "https://sparrowplugins.com"
+  },
+  "homepage": "https://iprenewals.sparrowplugins.com",
+  "license": "MIT",
+  "repository": "https://github.com/sparrowplugins/ai-connectors"
+}

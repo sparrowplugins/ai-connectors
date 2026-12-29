@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "iprights": {
+      "type": "streamable-http",
+      "url": "https://iprenewals.sparrowplugins.com/mcp"
+    }
+  }
+}
