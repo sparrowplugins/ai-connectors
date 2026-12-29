@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sparrow-crane-inspections",
+  "version": "1.0.0",
+  "description": "Keeps the monthly and yearly inspection dates for each crane and chain sling, records who inspected it and what they found, and says what a crane needs before it goes back to work after standing idle.",
+  "author": {
+    "name": "Sparrow Plugins",
+    "email": "support@sparrowplugins.com",
+    "url": "https://sparrowplugins.com"
+  },
+  "homepage": "https://craneinspections.sparrowplugins.com",
+  "license": "MIT",
+  "repository": "https://github.com/sparrowplugins/ai-connectors"
+}
